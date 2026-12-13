@@ -1,0 +1,17 @@
+#ifndef CONFIG_H
+#define CONFIG_H
+
+#include <stdint.h>
+
+// Copy this file to a new "config.h" (gitignored - same folder) and fill in your values.
+
+// --- WiFi ---
+constexpr const char* WIFI_SSID = "your-wifi-ssid";
+constexpr const char* WIFI_PASSWORD = "your-wifi-password";
+
+// --- MQTT broker ---
+constexpr const char* MQTT_BROKER = "192.168.1.100";  // broker IP or hostname
+constexpr uint16_t MQTT_PORT = 1883;
+constexpr const char* MQTT_CLIENT_ID = "esp8266-imu-01";  // must be unique per device
+
+#endif  // CONFIG_H
