@@ -4,7 +4,7 @@ ESP8266 firmware that reads orientation and motion from a **BNO055** 9-DOF IMU (
 NDOF sensor fusion) and publishes the data as JSON to an **MQTT broker**. An SH1106
 OLED shows connection, calibration and orientation status.
 
-![Overview Image](docs/cover.jpg)
+![Overview Image](docs/hardware-and-graphs.jpg)
 
 ```
 BNO055 ──(I2C)──► ESP8266 ──(WiFi)──► MQTT broker ──► Any MQTT client
